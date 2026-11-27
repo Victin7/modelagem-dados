@@ -1,4 +1,12 @@
-# 🍽️ Palazio del Chef — Relatório Técnico Final
+<!-- topo:inicio -->
+<p align="center">
+  <img src="./.github/readme/banner.svg" alt="Modelagem de Dados — Simulação de banco de dados: modelo, tabelas e consultas da disciplina de Modelagem de Dados." width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1a0d10?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQL-1a0d10?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+</p>
+<!-- topo:fim -->
 
 ### Modelagem de Banco de Dados · Entrega 2 (modelo lógico, SQL em MySQL e arquitetura analítica)
 
